@@ -1,0 +1,17 @@
+# Node
+frontend/node_modules/
+frontend/package-lock.json
+
+# Python
+backend/__pycache__/
+backend/*.pyc
+
+# VSCode
+.vscode/
+
+# Docker
+*.log
+
+# Environment
+.env
+
